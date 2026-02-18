@@ -4,41 +4,16 @@ const Task2 = () => {
 	const [options, setOptions] = useState([])
 	const [filtered, setFiltered] = useState([])
 	const [selected, setSelected] = useState([])
-
 	const [search, setSearch] = useState('')
-
-	// Manage dropdown open/close
 	const [open, setOpen] = useState(false)
-
-	// For keyboard navigation highlight
 	const [highlightIndex, setHighlightIndex] = useState(0)
 
-	// References for outside click + auto-focus
 	const ref = useRef(null)
 	const searchRef = useRef(null)
 
 	/* ---------------------------------------------
      ASYNC LOADING OF DROPDOWN OPTIONS
      --------------------------------------------- */
-
-	//      Async loading means fetching data in the background without blocking the user interface.
-	// React loads the UI first and updates it later when the async data arrives.
-
-	// ✅ What is useRef in React?
-
-	// useRef is a React hook used to store a mutable value that:
-
-	// does not cause re-renders
-
-	// persists between renders
-
-	// It is commonly used for:
-	// ✔ Accessing DOM elements
-	// ✔ Storing values you don’t want to trigger re-renders
-	// ✔ Managing focus
-	// ✔ Detecting outside clicks
-	// ✔ Storing timers or previous values
-
 	useEffect(() => {
 		setTimeout(() => {
 			const data = [

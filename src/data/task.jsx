@@ -3,7 +3,6 @@ import Task2 from '../tasks/Task2'
 import Task3 from '../tasks/Task3'
 import Task4 from '../tasks/Task4'
 import Task5 from '../tasks/Task5'
-import Task6 from '../tasks/Task6'
 
 export const tasks = [
 	{ id: 1, title: 'DateTime Widget Customization', component: Task1 },
@@ -15,5 +14,5 @@ export const tasks = [
 		title: 'Firebase Notifications & Crashlytics Integration',
 		component: Task5,
 	},
-	{ id: 6, title: 'Al Implementation', component: Task6 },
+	
 ]
